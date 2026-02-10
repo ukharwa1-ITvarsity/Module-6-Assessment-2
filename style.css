@@ -1,0 +1,228 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #363636;
+}
+
+p {
+    line-height: 190%;
+}
+
+a {
+    text-decoration: none;
+    color: maroon;
+}
+
+#menu {
+    background-color: #850a16;
+    height: 100px;
+}
+
+#menu ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-align: center;
+}
+
+#menu li {
+    display: inline-block;
+}
+
+#menu a {
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 16px;
+    line-height: 100px;
+    color: white;
+
+    padding: 0 40px;
+    border: none;
+    display: block;
+}
+
+#menu a:hover {
+    background-color: #9c121a;
+}
+
+#header {
+    padding: 60px 0px 40px 0;
+    background-color: rgba(51,51,51,0.9);
+    text-align: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+#header h1 {
+    letter-spacing: 0.1em;
+    font-size: 44px;
+    color: white;
+}
+
+#header p{
+    letter-spacing: 0.1em;
+    color: white;
+}
+
+#banner {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    width: 100%;
+    height: 570px;
+    z-index: 1;
+    overflow: hidden;
+}
+
+#banner img {
+    width: 100%;
+    height: 570px;
+    object-fit: cover;
+}
+
+#page {
+    min-height: 400px;
+    padding: 20px;
+    margin-top: 300px;
+}
+
+#page h2 {
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 18px;
+    color: #850a16;
+}
+
+#content {
+    float: left;
+    width: 70%;
+}
+
+#sidebar {
+    float: right;
+    width: 25%;
+}
+
+ul.styled {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+ul.styled li {
+    border-top: 1px solid #e5e5e5;
+    padding: 14px 0px;
+}
+
+#footer {
+    width: 100%;
+    height: 340px;
+    background-color: #1e1b1a;
+    padding-top: 25px;
+    padding-left: 22px;
+    clear: both;
+}
+
+#footer h2 {
+    font-size: 18px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: white;
+}
+
+#footer p, #footer a {
+    color: #adadad;
+}
+
+#box1 {
+    float: left;
+    width: 30%;
+    padding-right: 30px;
+}
+
+#box2 {
+    float: left;
+    width: 30%;
+    padding-right: 30px;
+}
+
+#box3 {
+    float: right;
+    width: 30%;
+    padding-left: 30px;
+}
+
+#copyright {
+    width: 100%;
+    height: 130px;
+    text-align: center;
+    background-color: #850a16;
+    padding-top: 55px;
+    clear: both;
+}
+
+#copyright p {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: white;
+}
+
+#gallery img{
+	width:120px;
+	margin:12px;
+	-moz-transition: -moz-transform 0.5s ease-in;
+	-webkit-transition: -webkit-transform 0.5s ease-in;
+	-o-transition: -o-transform 0.5s ease-in;
+}
+
+#gallery img:hover{
+	-moz-transform: scale(3);
+	-webkit-transform: scale(3);
+	-o-transform: scale(3);
+ }
+
+
+.car-listing {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.car-listing img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 20px;
+}
+
+.car-details h3 {
+    margin: 0 0 8px 0;
+    font-size: 22px;
+    color: #850a16;
+}
+
+.car-details p {
+    margin: 0;
+    line-height: 1.5;
+    color: #363636;
+}
+
+.car-listing:hover {
+    background-color: #f1f1f1;
+    transform: translateY(-2px);
+    transition: all 0.2s ease-in-out;
+}
